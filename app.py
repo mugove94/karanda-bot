@@ -92,26 +92,18 @@ def whatsapp_reply():
     # EMERGENCY
     elif incoming_msg == "3" or "emergency" in incoming_msg:
         msg.body(
-            "🚑 Emergency Contacts:
-"
-            "+263-774-082-211
-"
-            "+263-861-208-2211
-"
-            "+263-784-547-573 (WhatsApp only)
-
-"
-            "For urgent cases, please call immediately or come to the hospital.
-
-"
+            "🚑 Emergency Contacts:\n"
+            "+263-774-082-211\n"
+            "+263-861-208-2211\n"
+            "+263-784-547-573 (WhatsApp only)\n\n"
+            "For urgent cases, please call immediately or come to the hospital.\n\n"
             "Reply 0 for menu"
         )
 
     # TALK TO STAFF
     elif incoming_msg == "4" or "staff" in incoming_msg or "help" in incoming_msg:
         msg.body(
-            "👩‍⚕️ A staff member will contact you shortly.
-"
+            "👩‍⚕️ A staff member will contact you shortly.\n"
             "Please describe your issue."
         )
 
@@ -122,14 +114,10 @@ def whatsapp_reply():
         print(alert_msg)  # replace with real forwarding logic
 
         msg.body(
-            "🚑 Your emergency request has been forwarded immediately.
-"
-            "You may also contact directly:
-"
-            "+263-784-547-573 (WhatsApp)
-"
-            "+263-774-082-211
-"
+            "🚑 Your emergency request has been forwarded immediately.\n"
+            "You may also contact directly:\n"
+            "+263-784-547-573 (WhatsApp)\n"
+            "+263-774-082-211\n"
             "+263-861-208-2211"
         )
 
